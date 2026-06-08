@@ -1,0 +1,16 @@
+import Foundation
+
+let SHORT_STAY_MIN_DAYS    = 20
+let SHORT_STAY_MAX_DAYS    = 40
+let STUDY_MIN_DAYS         = 20
+let STUDY_MAX_DAYS         = 40
+let JOIN_FAMILY_MIN_DAYS   = 130
+let JOIN_FAMILY_MAX_DAYS   = 260
+let WORK_PERMIT_MIN_DAYS   = 20
+let WORK_PERMIT_MAX_DAYS   = 60
+let WORKING_HOLIDAY_MIN_DAYS = 20
+let WORKING_HOLIDAY_MAX_DAYS = 40
+let TRANSIT_MIN_DAYS       = 5
+let TRANSIT_MAX_DAYS       = 15
+
+let URL_APPEALS_INFO = "https://www.irishimmigration.ie"
